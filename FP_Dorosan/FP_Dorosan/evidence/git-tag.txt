@@ -1,0 +1,1 @@
+Generate after creating and pushing your actual v1.0 tag with: git show v1.0 --stat > ../evidence/git-tag.txt

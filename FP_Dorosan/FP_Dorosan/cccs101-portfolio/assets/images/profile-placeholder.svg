@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+<title id="title">Profile image placeholder</title><desc id="desc">A simple neutral avatar illustration to replace with a personal profile image or avatar.</desc>
+<rect width="360" height="360" rx="28" fill="#eaf1fb"/><circle cx="180" cy="128" r="68" fill="#8da8cc"/><path d="M62 330c8-76 54-116 118-116s110 40 118 116" fill="#2457a6"/><text x="180" y="345" text-anchor="middle" font-family="Arial" font-size="12" fill="#17365d">REPLACE THIS PLACEHOLDER</text></svg>

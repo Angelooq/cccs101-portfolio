@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CCCS 101 student e-portfolio">
+  <title>Projects | CCCS 101 E-Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CCCS 101 <span>E-Portfolio</span></a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="domains.html">Domains</a>
+<a href="reflections.html">Reflections</a>
+<a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    
+
+<section class="section" id="computational-thinking">
+  <h2>1. Computational Thinking</h2>
+  <div class="card-grid">
+    <article class="card artifact">
+  <h3>Artifact 1: [Flowchart]</h3>
+
+
+<p class="artifact-meta">Source: Water Consumption Billing Flowchart Activity · Type: Flowchart · Skills: Decision-Making, Conditional Statements, Variables, Arithmetic Operations, and Problem-Solving</p>
+
+<p>
+  <strong>Flowchart Image:</strong>
+  <a href="flowchart.html" target="_blank" rel="noopener">View the full flowchart</a>
+</p>
+
+<p><strong>What I did:</strong> I created a flowchart that calculates a customer's water bill based on their water consumption. It uses different rates depending on the amount of water consumed, applies a 5% discount for senior citizens, adds a fixed surcharge, and displays the final bill.</p>
+
+<p><strong>What I learned:</strong> I learned how to use flowcharts to represent the steps of a program visually. I also improved my understanding of decision-making, conditional statements, and mathematical operations in solving real-life problems.</p>
+
+
+</article>
+
+<article class="card artifact">
+  <h3>Artifact 2: [Standard Pseudocode]</h3>
+
+<p class="artifact-meta">Source: Standard Pseudocode Activity · Type: Pseudocode · Skills: Input, Variables, Conditional Statements, Arithmetic Operations, and Output</p>
+
+<figure>
+  <img src="images/pseudocode.png" alt="Standard pseudocode for the water bill program">
+  <figcaption>Standard pseudocode for the water bill program. <a href="pseudocode.txt" target="_blank" rel="noopener">View as text</a></figcaption>
+</figure>
+<p><strong>What I did:</strong> I created a pseudocode program that calculates a customer's total bill based on their consumption. It uses different rates for each consumption level, checks if the customer is a senior citizen, applies the appropriate discount, and adds a surcharge to calculate the final bill.</p>
+
+<p><strong>What I learned:</strong> I learned how to use conditional statements, variables, and mathematical operations to solve problems. I also understood how pseudocode helps organize the steps of a program before converting it into actual code.</p>
+
+</article>
+  </div>
+</section>
+<section class="section" id="systems-cli">
+  <h2>2. Systems and CLI</h2>
+  <div class="card-grid">
+
+<!-- Artifact 3 -->
+<article class="card artifact">
+  <h3>Artifact 3: Linux File Permissions Lab</h3>
+  <p class="artifact-meta">Source: Computer Systems activity · Type: Terminal lab · Skills: file permissions, process management, Linux CLI</p>
+  <figure>
+    <img src="images/artifact3.png" alt="Terminal showing ls -l, chmod 640 and ps aux commands">
+    <figcaption>Commands used to view and change the permissions of report.txt and to list running processes.</figcaption>
+  </figure>
+  <p><strong>What I did:</strong> I used <code>ls -l</code> to view the permissions of a file named report.txt, then changed them with <code>chmod 640</code> so the owner can read and write, the group can only read, and others have no access. I ran <code>ls -l</code> again to confirm the change and used <code>ps aux | head -5</code> to list running processes and see their owners.</p>
+  <p><strong>What I learned:</strong> Each permission set (owner, group, others) is a number made of read = 4, write = 2 and execute = 1. That is why 640 means 6 (read and write) for the owner, 4 (read only) for the group and 0 (nothing) for everyone else.</p>
+</article>
+
+    </article>
+
+     <!-- Artifact 4 -->
+    <article class="card artifact">
+      <h3>Artifact 4: Number Base Conversion in the Shell</h3>
+      <p class="artifact-meta">Source: Data Representation activity · Type: Command-line exercise · Skills: binary, hexadecimal, octal, decimal conversion</p>
+      <figure>
+        <img src="images/artifact4.png" alt="Terminal showing binary, hex and octal conversion commands">
+        <figcaption>Commands used to convert 101101 from binary to decimal, hexadecimal and octal.</figcaption>
+      </figure>
+      <p><strong>What I did:</strong> I converted the binary number 101101 to decimal with <code>echo $((2#101101))</code>, which gave 45. Then I used <code>printf</code> to convert 45 to hexadecimal (2d) and octal (55), and checked the results by hand using place values.</p>
+      <p><strong>What I learned:</strong> Binary, decimal, hexadecimal and octal are different ways of writing the same value. Hexadecimal is useful because one hex digit equals exactly four bits, so 2d maps directly to 0010 1101.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="section" id="networking-security">
+  <h2>3. Networking and Security</h2>
+  <div class="card-grid">
+
+    <!-- Artifact 5 -->
+    <article class="card artifact">
+      <h3>Artifact 5: Network Connectivity and IP Addressing Lab</h3>
+      <p class="artifact-meta">Source: Networking activity · Type: Terminal lab · Skills: IP addressing, DNS, connectivity troubleshooting</p>
+      <figure>
+        <img src="images/artifact5.png" alt="Terminal showing ip addr, ping and traceroute commands">
+        <figcaption>Commands used to check my IP address, test connectivity and trace the route to google.com.</figcaption>
+      </figure>
+      <p><strong>What I did:</strong> I checked my device's IP address with <code>ip addr</code>, then tested connectivity with <code>ping</code> to 8.8.8.8 and to google.com. I also ran <code>traceroute</code> to see the path my traffic took to reach google.com.</p>
+      <p><strong>What I learned:</strong> Pinging an IP address works without DNS, but pinging a domain name needs DNS to translate it first. If the IP works and the name fails, the problem is DNS and not the connection, which helps narrow down troubleshooting.</p>
+    </article>
+
+    <!-- Artifact 6 -->
+    <article class="card artifact">
+      <h3>Artifact 6: Password Hashing with SHA-256</h3>
+      <p class="artifact-meta">Source: Cybersecurity activity · Type: Command-line exercise · Skills: hashing, data integrity, password security</p>
+      <figure>
+        <img src="images/artifact6.png" alt="Terminal showing two sha256sum commands">
+        <figcaption>Commands used to hash two nearly identical passwords with SHA-256.</figcaption>
+      </figure>
+      <p><strong>What I did:</strong> I used <code>sha256sum</code> to hash two passwords that differ by only one letter, "password123" and "Password123", and compared the two outputs.</p>
+      <p><strong>What I learned:</strong> Changing a single character produces a completely different hash, which is why hashes are used to check that data has not been changed. I also learned that hashing alone is not enough to protect weak passwords, because attackers can precompute hashes of common passwords, so real systems add a salt.</p>
+    </article>
+
+  </div>
+</section>
+  </div>
+</section>
+      <p>CCCS 101 — Introduction to Computing</p>
+
+    </div>
+  </footer>
+</body>
+</html>

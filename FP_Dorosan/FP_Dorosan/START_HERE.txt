@@ -1,0 +1,13 @@
+CCCS 101 E-PORTFOLIO STARTER
+
+1. Extract this ZIP.
+2. Open the cccs101-portfolio folder in VS Code.
+3. Install/use the Live Server extension, then right-click index.html > Open with Live Server.
+4. Replace every [bracketed prompt] with your own correct details.
+5. Add your own actual artifact evidence and write your own reflections.
+6. Read cccs101-portfolio/README.md and evidence/README.md before submitting.
+
+IMPORTANT:
+This is a ready website scaffold, not a completed graded project. Your assignment specifies the course starter code at:
+W16-18_web_eportfolio/eportfolio_components/
+If that folder is provided separately by your instructor, copy its required components into your working project and follow the assignment's exact starter-code instructions. This ZIP does not fabricate validator screenshots, Lighthouse results, peer reviews, Git history, or video evidence.

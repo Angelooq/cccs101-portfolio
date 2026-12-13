@@ -1,0 +1,1 @@
+Generate after your actual commits with: git log --oneline > ../evidence/git-log.txt
